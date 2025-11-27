@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehdi Hospital - Centro Médico Especializado</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <img src="../img/image-removebg-preview (18).png" alt="Mehdi Hospital Logo"
+                    style="max-height: 70px;">
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Nossos Serviços
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#home">Home</a></li>
+                        <li><a class="dropdown-item" href="#about">Sobre</a></li>
+                        <li><a class="dropdown-item" href="#services">Serviços</a></li>
+                        <li><a class="dropdown-item" href="#emergency">Emergencia</a></li>
+                        <li><a class="dropdown-item" href="#specialties">Especialidades</a></li>
+                        <li><a class="dropdown-item" href="#doctors">Medicos</a></li>
+                        <li><a class="dropdown-item" href="#exams">Exames</a></li>
+                        <li><a class="dropdown-item" href="#location">Localização</a></li>
+                        <li><a class="dropdown-item" href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="../pages/questionario.html" class="nav__link active-link">Triagem</a></li>
+                    <li class="nav__item"><a href="../pages/emergencia.html" class="nav__link active-link">Emergencia</a></li>
+                    <!-- NOVO BOTÃO ACESSO PROFISSIONAL -->
+                
+                </ul>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home__bg">
+            <img src="../img/Hospital1.png"
+                alt="Hospital Moderno" class="home__img">
+        </div>
+        <div class="home__container container">
+            <div class="home__content">
+                <h1 class="home__title">
+                    Bem-vindo ao <br>
+                    <span class="home__highlight">Conecta Saúde</span>
+                </h1>
+                <p class="home__description">
+                    Cuidando da sua saúde com excelência e tecnologia de ponta
+                </p>
+                <div class="home__buttons">
+                    <a href="../pages/questionario.html" class="btn btn-primary">Iniciar Triagem</a>
+                    <a href="#about" class="btn btn-secondary">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section__title">Sobre Nós</h2>
+            <div class="about__content">
+                <div class="about__image">
+                    <img src="../img/sobreNos.jpeg"
+                        alt="Sobre o Hospital">
+                </div>
+                <div class="about__text">
+                    <h3>Excelência em Cuidados de Saúde</h3>
+                    <p>Somos uma equipe dedicada a transformar o atendimento e a priorização de cuidados. Acreditamos que cada pessoa merece ser vista com atenção, respeito e segurança desde o primeiro contato. Por isso, desenvolvemos um sistema de triagem ágil, preciso e totalmente confiável, garantindo que as decisões sejam tomadas com rapidez e baseadas em dados.
+
+Nossa missão é organizar o fluxo de atendimento, otimizar recursos e apoiar profissionais e instituições naquilo que mais importa: cuidar de vidas com excelência.
+
+Mais do que tecnologia, entregamos confiança, clareza e acolhimento em cada etapa do processo.</p>
+
+                    <div class="about__features">
+                        <div class="feature">
+                            <i class="fas fa-user-md"></i>
+                            <span>foco no bem-estar das pessoas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-procedures"></i>
+                            <span>rapidez no atendimento</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>precisão nas prioridades</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section__title">Nossos Serviços</h2>
+            <div class="services__grid">
+                <div class="service__card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Cardiologia</h3>
+                    <p>Exames e tratamentos cardíacos com tecnologia de ponta</p>
+                </div>
+                <div class="service__card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neurologia</h3>
+                    <p>Atendimento especializado em doenças neurológicas</p>
+                </div>
+                <div class="service__card">
+                    <i class="fas fa-baby"></i>
+                    <h3>Pediatria</h3>
+                    <p>Cuidados especializados para crianças e adolescentes</p>
+                </div>
+                <div class="service__card">
+                    <i class="fas fa-x-ray"></i>
+                    <h3>Diagnóstico</h3>
+                    <p>Exames de imagem e laboratoriais precisos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Section -->
+    <section class="emergency section" id="emergency">
+        <div class="container">
+            <div class="emergency__content">
+                <div class="emergency__info">
+                    <h2 class="section__title">Plantão 24 Horas</h2>
+                    <div class="emergency__features">
+                        <div class="emergency__feature">
+                            <i class="fas fa-ambulance"></i>
+                            <div>
+                                <h3>Ambulância 24h</h3>
+                                <p>Serviço de resgate rápido e equipado</p>
+                            </div>
+                        </div>
+                        <div class="emergency__feature">
+                            <i class="fas fa-first-aid"></i>
+                            <div>
+                                <h3>Pronto Socorro</h3>
+                                <p>Atendimento imediato para emergências</p>
+                            </div>
+                        </div>
+                        <div class="emergency__feature">
+                        
+                     
+                </div>
+                <div class="emergency__image">
+                    <img src="../img/hospital.png"
+                        alt="Pronto Socorro">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties section" id="specialties">
+        <div class="container">
+            <h2 class="section__title">Nossas Especialidades</h2>
+            <div class="specialties__grid">
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Cardiologia</h3>
+                    <ul>
+                        <li>Ecocardiograma</li>
+                        <li>Cateterismo</li>
+                        <li>Teste Ergométrico</li>
+                        <li>Holter 24h</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h3>Pneumologia</h3>
+                    <ul>
+                        <li>Espirometria</li>
+                        <li>Broncoscopia</li>
+                        <li>Polissonografia</li>
+                        <li>Oxigenoterapia</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neurologia</h3>
+                    <ul>
+                        <li>Eletroencefalograma</li>
+                        <li>EMG</li>
+                        <li>Doppler Transcraniano</li>
+                        <li>Botox Terapêutico</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <h3>Ortopedia</h3>
+                    <ul>
+                        <li>Artroscopia</li>
+                        <li>Próteses</li>
+                        <li>Traumatologia</li>
+                        <li>Reabilitação</li>
+                    </ul>
+                </div>
+
+                <!-- NOVAS ESPECIALIDADES ADICIONADAS -->
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-allergies"></i>
+                    </div>
+                    <h3>Dermatologia</h3>
+                    <ul>
+                        <li>Dermatoscopia</li>
+                        <li>Bioṕsia de Pele</li>
+                        <li>Crioterapia</li>
+                        <li>Laserterapia</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Oftalmologia</h3>
+                    <ul>
+                        <li>Tonometria</li>
+                        <li>Fundoscopia</li>
+                        <li>Cirurgia de Catarata</li>
+                        <li>Cirurgia Refrativa</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-ear"></i>
+                    </div>
+                    <h3>Otorrinolaringologia</h3>
+                    <ul>
+                        <li>Videolaringoscopia</li>
+                        <li>Audiometria</li>
+                        <li>Cirurgia Endoscópica</li>
+                        <li>Teste Vestibular</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Endocrinologia</h3>
+                    <ul>
+                        <li>Dosagem Hormonal</li>
+                        <li>Teste de Tolerância à Glicose</li>
+                        <li>Densitometria Óssea</li>
+                        <li>Acompanhamento Tireoidiano</li>
+                    </ul>
+                </div>
+                <div class="specialty__card">
+                    <div class="specialty__icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Psiquiatria</h3>
+                    <ul>
+                        <li>Psicoterapia</li>
+                        <li>Eletroconvulsoterapia</li>
+                        <li>Avaliação Neuropsicológica</li>
+                        <li>Terapia Cognitivo-Comportamental</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors section" id="doctors">
+        <div class="container">
+            <h2 class="section__title">Nossa Equipe</h2>
+            <div class="doctors__grid">
+                <div class="doctor__card">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Dr. Vera Kali">
+                    <h3>Dr. Vera Kali</h3>
+                    <p>Cirurgia Geral</p>
+                    <span>CRM: 12345</span>
+                </div>
+                <div class="doctor__card">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Dr. Zinia Zara">
+                    <h3>Dr. Zinia Zara</h3>
+                    <p>Cardiologia</p>
+                    <span>CRM: 12346</span>
+                </div>
+                <div class="doctor__card">
+                    <img src="https://images.unsplash.com/photo-1591604021695-0c69b7c05981?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Dr. Sarah W.">
+                    <h3>Dr. Sarah W.</h3>
+                    <p>Neurocirurgia</p>
+                    <span>CRM: 12347</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exams Section -->
+    <section class="exams section" id="exams">
+        <div class="container">
+            <h2 class="section__title">Exames e Diagnóstico</h2>
+            <div class="exams__content">
+                <div class="exams__list">
+                    <div class="exam__category">
+                        <h3><i class="fas fa-x-ray"></i> Imagem</h3>
+                        <ul>
+                            <li>Ressonância Magnética</li>
+                            <li>Tomografia Computadorizada</li>
+                            <li>Ultrassonografia</li>
+                            <li>Raio-X Digital</li>
+                            <li>Mamografia</li>
+                            <li>Densitometria Óssea</li>
+                        </ul>
+                    </div>
+                    <div class="exam__category">
+                        <h3><i class="fas fa-flask"></i> Laboratorial</h3>
+                        <ul>
+                            <li>Exames de Sangue</li>
+                            <li>Urina e Fezes</li>
+                            <li>Testes Genéticos</li>
+                            <li>Marcadores Tumorais</li>
+                            <li>Hormonais</li>
+                            <li>Alergias</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="exams__appointment">
+                    <h3>Agendar Exames</h3>
+                    <form class="appointment__form">
+                        <div class="form__group">
+                            <label for="exam-type">Tipo de Exame</label>
+                            <select id="exam-type" required>
+                                <option value="">Selecione o exame</option>
+                                <option value="ressonancia">Ressonância Magnética</option>
+                                <option value="tomografia">Tomografia</option>
+                                <option value="ultrassom">Ultrassom</option>
+                                <option value="laboratorial">Exames Laboratoriais</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="exam-date">Data Preferencial</label>
+                            <input type="date" id="exam-date" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="exam-time">Horário Preferencial</label>
+                            <select id="exam-time" required>
+                                <option value="">Selecione o horário</option>
+                                <option value="manha">Manhã (8h-12h)</option>
+                                <option value="tarde">Tarde (13h-17h)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Solicitar Agendamento</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance Section -->
+    <section class="insurance section" id="insurance">
+        <div class="container">
+            <h2 class="section__title">Convênios Aceitos</h2>
+            <div class="insurance__grid">
+                <div class="insurance__card">
+                    <img src="../img/download.png" alt="Unimed">
+                    <span>Unimed</span>
+                </div>
+                <div class="insurance__card">
+                    <img src="../img/download (1).png" alt="Amil">
+                    <span>Amil</span>
+                </div>
+                <div class="insurance__card">
+                    <img src="../img/download.jpg" alt="Bradesco Saúde">
+                    <span>Bradesco Saúde</span>
+                </div>
+                <div class="insurance__card">
+                    <img src="../img/download (2).png" alt="SulAmérica">
+                    <span>SulAmérica</span>
+                </div>
+            </div>
+            <div class="insurance__info">
+                <p> Aceitamos a maioria dos convênios médicos</p>
+                <p> Autorização online rápida</p>
+                <p> Parceria com mais de 50 operadoras</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section - Mapa de Itapetininga -->
+    <section class="location section" id="location">
+        <div class="container">
+            <h2 class="section__title">Nossa Localização</h2>
+            <div class="location__content">
+                <div class="location__info">
+                    <h3> Hospital Itapetininga</h3>
+                    <p>Estamos localizados no coração de Itapetininga, oferecendo fácil acesso a todos os bairros da
+                        cidade e regiões vizinhas.</p>
+
+                    <div class="location__details">
+                        <div class="location__detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Endereço</h4>
+                                <p>R. Padre Albuquerque, 219 - 18200-075<br>Centro, Itapetininga - SP<br>CEP: 18200-000
+                                </p>
+                            </div>
+                        </div>
+                        <div class="location__detail">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Segunda a Sexta: 7h às 22h<br>Sábado: 7h às 18h<br>Domingo: 8h às 12h<br>Pronto
+                                    Socorro: 24 horas</p>
+                            </div>
+                        </div>
+                        <div class="location__detail">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telefone</h4>
+                                <p>(15) 3275-7800</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location__features">
+                        <h4>Facilidades</h4>
+                        <div class="features__list">
+                            <div class="feature__item">
+                                <i class="fas fa-parking"></i>
+                                <span>Estacionamento Gratuito</span>
+                            </div>
+                            <div class="feature__item">
+                                <i class="fas fa-wheelchair"></i>
+                                <span>Acesso para Deficientes</span>
+                            </div>
+                            <div class="feature__item">
+                                <i class="fas fa-bus"></i>
+                                <span>Fácil Acesso de Ônibus</span>
+                            </div>
+                            <div class="feature__item">
+                                <i class="fas fa-wifi"></i>
+                                <span>Wi-Fi Gratuito</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location__map">
+                    <div class="map__container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58570.07249821716!2d-48.07796924277745!3d-23.5925971212441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5a9e5b5c5b5b5%3A0x5c5b5c5b5c5b5c5b!2sItapetininga%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000!5m2!1spt-BR!2sbr"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="map__actions">
+                        <a href="https://maps.google.com/maps?q=Itapetininga+SP" target="_blank"
+                            class="btn btn-primary">
+                            <i class="fas fa-directions"></i>
+                            Como Chegar
+                        </a>
+                        <a href="https://waze.com/ul?q=Itapetininga%20SP" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-waze"></i>
+                            Abrir no Waze
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section__title">Entre em Contato</h2>
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="info__item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>R. Padre Albuquerque, 219 - SP, 18200-075<br>Centro, Itapetininga - SP</p>
+                        </div>
+                    </div>
+                    <div class="info__item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(15) 3275-7800</p>
+                        </div>
+                    </div>
+                    <div class="info__item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>conecta.saude@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info__item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 7h às 22h<br>Sábado: 7h às 18h<br>Domingo: 8h às 12h</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <input type="tel" placeholder="Seu Telefone">
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>conecta Saúde</h3>
+                    <p>Cuidando da sua saúde com excelência e compromisso.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h4>Departamentos</h4>
+                    <ul>
+                        <li><a href="#emergency">Pronto Socorro</a></li>
+                        <li><a href="#exams">Diagnóstico</a></li>
+                        <li><a href="#specialties">Especialidades</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Sobre Nós</a></li>
+                        <li><a href="#doctors">Nossa Equipe</a></li>
+                        <li><a href="#location">Localização</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4>Contato</h4>
+                    <div class="footer__contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i>R. Padre Albuquerque, 219 - Centro, Itapetininga - SP, 18200-075</p>
+                        <p><i class="fas fa-phone"></i> (15) 3275-7800</p>
+                        <p><i class="fas fa-envelope"></i> concta.saude@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> 24 horas</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; <span id="current-year">2024</span> Conecta Saúde. Todos os direitos reservados.</p>
+                <div class="footer__links">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Mapa do Site</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/home.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

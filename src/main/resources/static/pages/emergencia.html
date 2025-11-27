@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaSaúde • Emergência</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/emergencia.css">
+</head>
+<body>
+<!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <img src="../img/image-removebg-preview (18).png" alt="Mehdi Hospital Logo"
+                    style="max-height: 70px;">
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Nossos Serviços
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="../pages/home.html">Home</a></li>
+                        <!-- <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Sobre</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Serviços</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Emergencia</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Especialidades</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Medicos</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Exames</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Localização</a></li>
+                        <li><a class="dropdown-item" href="../PaginaInicial/pages/home.html">Contato</a></li> -->
+                    </ul>
+                </div>
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="../pages/questionario.html" class="nav__link active-link">Triagem</a></li>
+                </ul>
+            </div>
+
+
+
+            <!-- <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Serviços</a></li>
+                    <li class="nav__item"><a href="#emergency" class="nav__link">Emergência</a></li>
+                    <li class="nav__item"><a href="#specialties" class="nav__link">Especialidades</a></li>
+                    <li class="nav__item"><a href="#doctors" class="nav__link">Médicos</a></li>
+                    <li class="nav__item"><a href="#exams" class="nav__link">Exames</a></li>
+                    <li class="nav__item"><a href="#location" class="nav__link">Localização</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contato</a></li>
+                </ul>
+            </div> -->
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- <header class="top-header">
+        <h1 class="logo">ConectaSaúde</h1>
+        <a href="../questionario/index.html" class="back-btn">Voltar para Triagem</a>
+    </header> -->
+
+
+    <main class="containers">
+
+        <h2 class="title">Serviços de Emergência</h2>
+        <p class="subtitle">Atendimento imediato • 24 horas por dia • 7 dias por semana</p>
+
+        <div class="alert-box">
+            <strong>⚠ EMERGÊNCIA MÉDICA</strong><br>
+            Em caso de risco de vida, ligue imediatamente para o SAMU: <strong>192</strong>
+        </div>
+
+        <section class="cards">
+            <div class="card">
+                <h3>🚑 SAMU</h3>
+                <p class="number">192</p>
+                <ul>
+                    <li>Atendimento médico emergencial</li>
+                    <li>Suporte avançado</li>
+                    <li>Urgência pré-hospitalar</li>
+                </ul>
+                <button onclick="ligar('192')">Ligar</button>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Bombeiros</h3>
+                <p class="number">193</p>
+                <ul>
+                    <li>Incêndios e explosões</li>
+                    <li>Resgates e salvamentos</li>
+                </ul>
+                <button onclick="ligar('193')">Ligar</button>
+            </div>
+
+            <div class="card">
+                <h3>🚓 Polícia Militar</h3>
+                <p class="number">190</p>
+                <ul>
+                    <li>Ocorrências policiais</li>
+                    <li>Segurança pública</li>
+                </ul>
+                <button onclick="ligar('190')">Ligar</button>
+            </div>
+
+            <div class="card">
+                <h3>🏛 Defesa Civil</h3>
+                <p class="number">199</p>
+                <ul>
+                    <li>Desastres naturais</li>
+                    <li>Calamidades públicas</li>
+                </ul>
+                <button onclick="ligar('199')">Ligar</button>
+            </div>
+
+            <div class="card">
+                <h3>🏥 Hospitais</h3>
+                <p class="number">(11) 4004-1234</p>
+                <ul>
+                    <li>Pronto-Socorro 24h</li>
+                    <li>Emergências traumáticas</li>
+                </ul>
+                <button onclick="ligar('1140041234')">Ligar</button>
+            </div>
+
+            <div class="card">
+                <h3>☠ Toxicologia</h3>
+                <p class="number">0800 772 4336</p>
+                <ul>
+                    <li>Intoxicações e envenenamentos</li>
+                    <li>Plantão 24 horas</li>
+                </ul>
+                <button onclick="ligar('08007724336')">Ligar</button>
+            </div>
+
+            
+        </section>
+
+    </main>
+
+    <script src="../js/emergencia.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

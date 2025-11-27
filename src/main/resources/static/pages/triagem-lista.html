@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Triagens - Sistema Médico</title>
+    <link rel="stylesheet" href="../css/triagem-lista.css">
+</head>
+<body>
+    <!-- VERIFICAÇÃO DE LOGIN -->
+    <script>
+        if (localStorage.getItem('profissionalLogado') !== 'true') {
+            window.location.href = 'profissional-login.html';
+        }
+    </script>
+
+    <header class="lista-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo e Título -->
+                <div class="logo-section">
+                    <img src="../img/image-removebg-preview (18).png" alt="ANJA Saúde Logo" class="logo-img">
+                  
+                </div>
+                
+                <!-- Informações do Usuário e Ações -->
+                <div class="header-actions">
+                    <div class="user-info">
+                        <div class="user-avatar">DA</div>
+                        <div class="user-details">
+                            <span class="user-name" id="profissionalNome">Dr. Adriano</span>
+                            <span class="user-role">Endócrino</span>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <a href="../index.html" class="btn btn-voltar-login">👥 Voltar ao Login</a>
+                        <button class="btn btn-logout" onclick="sair()">🚪 Sair</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="lista-main">
+        <div class="container">
+            <div class="page-header">
+                <h2>Controle de Triagens</h2>
+                <p>Triagens realizadas pelos pacientes</p>
+            </div>
+
+            <!-- Contadores -->
+            <div class="counters">
+                <div class="counter-item total">
+                    <span class="counter-number" id="totalCount">0</span>
+                    <span class="counter-label">Total</span>
+                </div>
+                <div class="counter-item critical">
+                    <span class="counter-number" id="criticalCount">0</span>
+                    <span class="counter-label">Críticos</span>
+                </div>
+                <div class="counter-item waiting">
+                    <span class="counter-number" id="waitingCount">0</span>
+                    <span class="counter-label">Aguardando</span>
+                </div>
+            </div>
+
+            <!-- Lista de Triagens -->
+            <div class="triagens-table-container">
+                <table class="triagens-table" id="triagensTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Paciente</th>
+                            <th>Idade</th>
+                            <th>Sintomas</th>
+                            <th>Nível</th>
+                            <th>Pontuação</th>
+                            <th>Status</th>
+                            <th>Data/Hora</th>
+                            <th>Ações</th> <!-- NOVA COLUNA -->
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Dados carregados via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="lista-footer">
+        <div class="container">
+            <p>Sistema de Triagem Hospitalar &copy; 2025</p>
+        </div>
+    </footer>
+
+    <script src="../js/triagem-lista.js"></script>
+</body>
+</html>
